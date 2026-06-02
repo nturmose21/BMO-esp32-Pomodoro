@@ -4,13 +4,13 @@ A small handheld BMO-inspired desktop companion built around an ESP32-C3 Super M
 
 The firmware plays a 128 x 64 animated BMO face on the OLED and overlays a simple Pomodoro timer. It is designed as a compact rechargeable desk gadget, fidget build, or beginner-friendly ESP32 enclosure project.
 
-> Add your schematic image here after uploading it to the repo:
+> <img width="1244" height="926" alt="BMO schematic" src="https://github.com/user-attachments/assets/d62a287d-cc77-4ceb-b6cf-f772a387cb05" />
 >
-> `![Wiring schematic](docs/schematic.png)`
+> 
 >
-> Add photos/renders here:
+> <img width="1290" height="854" alt="IMG_0771" src="https://github.com/user-attachments/assets/752987aa-8ba0-41eb-a6c8-73f23f260ee8" />
 >
-> `![Finished BMO build](docs/build-photo.jpg)`
+> 
 
 ## Features
 
